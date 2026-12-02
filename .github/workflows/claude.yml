@@ -30,4 +30,4 @@ jobs:
           fetch-depth: 1
       - uses: anthropics/claude-code-action@v1
         with:
-anthropic_api_key: ${{ secrets.APIKEY }}
+          anthropic_api_key: ${{ secrets.APIKEY }}
